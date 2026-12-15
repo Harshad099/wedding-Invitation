@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="gu">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <meta name="theme-color" content="#fdf2f5" />
+  <title>શુભવિવાહ | ચિ. હર્ષદ સંગ ચિ. વૈશાલી — પીપળીયા પરિવાર</title>
+  <meta name="description"
+    content="પીપળીયા પરિવારના આંગણે ચિ. હર્ષદ અને ચિ. વૈશાલીના શુભ લગ્ન પ્રસંગે આપનું હાર્દિક આમંત્રણ છે." />
+
+  <!-- Google Fonts: Gujarati Serif & Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans+Gujarati:wght@400;500;600;700&family=Noto+Serif+Gujarati:wght@500;600;700;800&display=swap"
+    rel="stylesheet" />
+
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🪔</text></svg>" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <!-- Gold & Petal Particle Canvas -->
+  <canvas id="gold-particles" aria-hidden="true"></canvas>
+
+  <!-- Royal Emerald & Gold Wax Seal Intro Curtain -->
+  <div id="intro-overlay" class="intro-overlay" role="dialog" aria-modal="true" aria-label="શાહી લગ્ન આમંત્રણ">
+    <div class="intro-bg" aria-hidden="true">
+      <img src="assets/bg-ganesha.jpg" alt="" class="intro-bg-img" />
+      <div class="intro-bg-vignette"></div>
+    </div>
+    <div class="intro-curtain intro-curtain-left" aria-hidden="true">
+      <svg class="royal-door-svg" viewBox="0 0 300 700" preserveAspectRatio="none">
+        <defs>
+          <linearGradient id="doorGoldL" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#FFF2C2" />
+            <stop offset="45%" stop-color="#D4A243" />
+            <stop offset="100%" stop-color="#8A5D13" />
+          </linearGradient>
+        </defs>
+        <!-- Outer carved gold border -->
+        <rect x="14" y="14" width="272" height="672" rx="8" fill="none" stroke="url(#doorGoldL)" stroke-width="3" />
+        <rect x="24" y="24" width="252" height="652" rx="5" fill="none" stroke="url(#doorGoldL)" stroke-width="1.2"
+          opacity="0.8" />
+        <!-- Upper Rajwadi Jharokha Arch Panel -->
+        <path d="M44 260 L44 125 Q44 75 95 62 Q130 52 150 38 Q170 52 205 62 Q256 75 256 125 L256 260 Z"
+          fill="rgba(255,244,220,0.22)" stroke="url(#doorGoldL)" stroke-width="2" />
+        <path d="M58 248 L58 130 Q58 88 102 76 Q132 68 150 54 Q168 68 198 76 Q242 88 242 130 L242 248 Z" fill="none"
+          stroke="url(#doorGoldL)" stroke-width="1" stroke-dasharray="4 3" />
+        <!-- Lotus Medallion in Upper Arch -->
+        <circle cx="150" cy="155" r="34" fill="none" stroke="url(#doorGoldL)" stroke-width="1.5" />
+        <circle cx="150" cy="155" r="20" fill="none" stroke="url(#doorGoldL)" stroke-width="1.2" />
+        <circle cx="150" cy="155" r="6" fill="url(#doorGoldL)" />
+        <!-- Middle Royal Studs & Band -->
+        <rect x="44" y="280" width="212" height="120" rx="6" fill="rgba(255,244,220,0.16)" stroke="url(#doorGoldL)"
+          stroke-width="1.8" />
+        <circle cx="150" cy="340" r="26" fill="none" stroke="url(#doorGoldL)" stroke-width="1.5" />
+        <circle cx="150" cy="340" r="10" fill="url(#doorGoldL)" />
+        <!-- Lower Carved Panel -->
+        <rect x="44" y="420" width="212" height="230" rx="6" fill="rgba(255,244,220,0.2)" stroke="url(#doorGoldL)"
+          stroke-width="2" />
+        <rect x="58" y="434" width="184" height="202" rx="4" fill="none" stroke="url(#doorGoldL)" stroke-width="1"
+          stroke-dasharray="4 3" />
+        <circle cx="150" cy="535" r="32" fill="none" stroke="url(#doorGoldL)" stroke-width="1.5" />
+        <circle cx="150" cy="535" r="8" fill="url(#doorGoldL)" />
+        <!-- Royal Brass Studs -->
+        <circle cx="38" cy="40" r="4" fill="url(#doorGoldL)" />
+        <circle cx="262" cy="40" r="4" fill="url(#doorGoldL)" />
+        <circle cx="38" cy="660" r="4" fill="url(#doorGoldL)" />
+        <circle cx="262" cy="660" r="4" fill="url(#doorGoldL)" />
+      </svg>
+      <div class="door-knocker"></div>
+    </div>
+    <div class="intro-curtain intro-curtain-right" aria-hidden="true">
+      <svg class="royal-door-svg" viewBox="0 0 300 700" preserveAspectRatio="none">
+        <defs>
+          <linearGradient id="doorGoldR" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#FFF2C2" />
+            <stop offset="45%" stop-color="#D4A243" />
+            <stop offset="100%" stop-color="#8A5D13" />
+          </linearGradient>
+        </defs>
+        <rect x="14" y="14" width="272" height="672" rx="8" fill="none" stroke="url(#doorGoldR)" stroke-width="3" />
+        <rect x="24" y="24" width="252" height="652" rx="5" fill="none" stroke="url(#doorGoldR)" stroke-width="1.2"
+          opacity="0.8" />
+        <path d="M44 260 L44 125 Q44 75 95 62 Q130 52 150 38 Q170 52 205 62 Q256 75 256 125 L256 260 Z"
+          fill="rgba(255,244,220,0.22)" stroke="url(#doorGoldR)" stroke-width="2" />
+        <path d="M58 248 L58 130 Q58 88 102 76 Q132 68 150 54 Q168 68 198 76 Q242 88 242 130 L242 248 Z" fill="none"
+          stroke="url(#doorGoldR)" stroke-width="1" stroke-dasharray="4 3" />
+        <circle cx="150" cy="155" r="34" fill="none" stroke="url(#doorGoldR)" stroke-width="1.5" />
+        <circle cx="150" cy="155" r="20" fill="none" stroke="url(#doorGoldR)" stroke-width="1.2" />
+        <circle cx="150" cy="155" r="6" fill="url(#doorGoldR)" />
+        <rect x="44" y="280" width="212" height="120" rx="6" fill="rgba(255,244,220,0.16)" stroke="url(#doorGoldR)"
+          stroke-width="1.8" />
+        <circle cx="150" cy="340" r="26" fill="none" stroke="url(#doorGoldR)" stroke-width="1.5" />
+        <circle cx="150" cy="340" r="10" fill="url(#doorGoldR)" />
+        <rect x="44" y="420" width="212" height="230" rx="6" fill="rgba(255,244,220,0.2)" stroke="url(#doorGoldR)"
+          stroke-width="2" />
+        <rect x="58" y="434" width="184" height="202" rx="4" fill="none" stroke="url(#doorGoldR)" stroke-width="1"
+          stroke-dasharray="4 3" />
+        <circle cx="150" cy="535" r="32" fill="none" stroke="url(#doorGoldR)" stroke-width="1.5" />
+        <circle cx="150" cy="535" r="8" fill="url(#doorGoldR)" />
+        <circle cx="38" cy="40" r="4" fill="url(#doorGoldR)" />
+        <circle cx="262" cy="40" r="4" fill="url(#doorGoldR)" />
+        <circle cx="38" cy="660" r="4" fill="url(#doorGoldR)" />
+        <circle cx="262" cy="660" r="4" fill="url(#doorGoldR)" />
+      </svg>
+      <div class="door-knocker"></div>
+    </div>
+    <div class="intro-content">
+      <div class="ganesh-emblem" aria-hidden="true">
+        <svg viewBox="0 0 64 64" width="56" height="56" fill="none" stroke="url(#goldGrad)" stroke-width="1.7">
+          <defs>
+            <linearGradient id="goldGrad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#FDF2D0" />
+              <stop offset="50%" stop-color="#E5C87E" />
+              <stop offset="100%" stop-color="#A6853C" />
+            </linearGradient>
+          </defs>
+          <circle cx="32" cy="32" r="28" stroke-dasharray="3 3" opacity="0.65" />
+          <path d="M32 10 C38 18, 44 22, 42 30 C40 36, 34 38, 32 42 C30 38, 24 36, 22 30 C20 22, 26 18, 32 10 Z" />
+          <path d="M24 44 Q32 52 40 44" stroke-linecap="round" />
+          <circle cx="32" cy="24" r="3" fill="#E5C87E" />
+        </svg>
+      </div>
+      <p class="intro-mantra">॥ શ્રી ગણેશાય નમ: ॥</p>
+      <div class="wax-seal">
+        <span id="intro-monogram">H &amp; V</span>
+      </div>
+      <h1 class="intro-title" id="intro-couple-title">ચિ. હર્ષદ સંગ ચિ. વૈશાલી</h1>
+      <p class="intro-subtitle">પીપળીયા પરિવારના શુભ લગ્ન પ્રસંગે આપનું હાર્દિક સ્વાગત છે</p>
+      <p class="intro-hint">આમંત્રણ <span id="intro-timer">૧૫</span> સેકન્ડમાં આપમેળે ખૂલશે...</p>
+    </div>
+  </div>
+
+  <!-- Floating Glassmorphic Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-brand" id="nav-brand">H &amp; V</a>
+      <nav class="nav-links" id="nav-links" aria-label="મુખ્ય મેનુ">
+        <a href="#hero">શુભવિવાહ</a>
+        <a href="#invitation">મંગળ પરિણય</a>
+        <a href="#events">માંગલિક અવસરો</a>
+        <a href="#family">પરિવાર</a>
+        <a href="#venue">શુભ સ્થળ</a>
+        <a href="#rsvp" class="nav-cta">ઈ-આમંત્રણ</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="mobile-menu-btn" class="icon-btn mobile-only" aria-label="મેનુ ખોલો">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         HERO SECTION: PALACE MANDAP + SHUBH VIVAH + COUNTDOWN
+         ========================================================= -->
+    <section id="hero" class="hero-section">
+      <div class="hero-bg">
+        <img src="assets/royal-palace-hero.jpg" alt="શાહી મહેલ લગ્ન મંડપ" class="hero-bg-img" />
+        <div class="hero-overlay"></div>
+      </div>
+
+      <div class="hero-card reveal">
+        <div class="ornate-corner tl"></div>
+        <div class="ornate-corner tr"></div>
+        <div class="ornate-corner bl"></div>
+        <div class="ornate-corner br"></div>
+        <div class="mandala-watermark" aria-hidden="true"></div>
+
+        <p class="shri-ganesh">॥ શ્રી ગણેશાય નમ: ॥</p>
+        <p class="hero-eyebrow">॥ શુભવિવાહ ॥</p>
+
+        <div class="couple-names">
+          <span class="groom-name" id="hero-groom">ચિ. હર્ષદ</span>
+          <span class="weds-amp" aria-hidden="true">સંગ</span>
+          <span class="bride-name" id="hero-bride">ચિ. વૈશાલી</span>
+        </div>
+
+        <div class="gold-divider">
+          <span></span><i>❖</i><span></span>
+        </div>
+
+        <p class="hero-date" id="hero-date">તા. ૧૨-૧૨-૨૦૨૫, શુક્રવાર</p>
+        <p class="hero-location" id="hero-city">મુ. નાજાપુર, તા. કુંકાવાવ, જી. અમરેલી</p>
+
+        <!-- Nimantrak Highlight Strip -->
+        <div class="hero-nimantrak">
+          <span class="nimantrak-label">નિમંત્રક:</span>
+          <span id="hero-inviters-inline">શ્રી સન્મુખભાઈ પીપળીયા • શ્રી જેરામભાઈ પીપળીયા</span>
+        </div>
+
+        <!-- Live Countdown -->
+        <div class="countdown-grid" id="countdown" data-wedding-date="2027-02-02T11:30:00" aria-label="લગ્નની ગણતરી">
+          <div class="cd-box">
+            <span class="cd-num" id="cd-days">૦૦</span>
+            <span class="cd-label">દિવસ</span>
+          </div>
+          <div class="cd-box">
+            <span class="cd-num" id="cd-hours">૦૦</span>
+            <span class="cd-label">કલાક</span>
+          </div>
+          <div class="cd-box">
+            <span class="cd-num" id="cd-mins">૦૦</span>
+            <span class="cd-label">મિનિટ</span>
+          </div>
+          <div class="cd-box">
+            <span class="cd-num" id="cd-secs">૦૦</span>
+            <span class="cd-label">સેકન્ડ</span>
+          </div>
+        </div>
+
+        <div class="hero-cta-group">
+          <a href="#rsvp" class="btn-gold-shimmer">💌 OK મેસેજ મોકલો</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         MANGAL PARINAY: COUPLE PORTRAIT & KANKOTRI INVITATION
+         ========================================================= -->
+    <section id="invitation" class="section">
+      <div class="section-bg-art" aria-hidden="true">
+        <img src="assets/bg-parinay.jpg" alt="" />
+        <div class="section-bg-vignette"></div>
+      </div>
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag" id="kuldevi-mantra">॥ આઈ શ્રી ખોડિયાર માં ॥</span>
+          <h2 class="section-title">મંગળ પરિણય</h2>
+          <div class="gold-divider"><span></span><i>✦</i><span></span></div>
+        </div>
+
+        <div class="parinay-layout">
+          <div class="couple-portrait-frame glass-card reveal">
+            <div class="ornate-corner tl"></div>
+            <div class="ornate-corner tr"></div>
+            <div class="ornate-corner bl"></div>
+            <div class="ornate-corner br"></div>
+            <img src="assets/royal-couple.jpg" alt="ચિ. હર્ષદ અને ચિ. વૈશાલી" class="portrait-img" />
+            <div class="portrait-caption">
+              <span>ચિ. હર્ષદ ♥ ચિ. વૈશાલી</span>
+            </div>
+          </div>
+
+          <div class="invitation-card glass-card reveal">
+            <p class="invite-prose" id="invite-message">સહર્ષ ખુશાલી સાથે જણાવવાનું કે અમારા કુળદેવી આઈશ્રી ખોડિયાર
+              માતાજી તથા સુરાપુરા દાદા ની અસીમ કૃપાથી</p>
+            <div class="couple-bio-stack">
+              <div class="bio-box">
+                <p class="bio-residence" id="groom-residence">ગામ - નાજાપુર નિવાસી</p>
+                <p class="bio-parents" id="groom-parents">અ.સૌ.હંસાબેન તથા શ્રી સન્મુખભાઈ પરસોતમભાઈ પીપળીયા ના લાડકવાયા
+                  સુપુત્ર</p>
+                <h3 class="bio-name" id="groom-full">ચિ. હર્ષદ</h3>
+              </div>
+              <div class="bio-divider"><span>ના શુભ લગ્ન</span></div>
+              <div class="bio-box">
+                <p class="bio-residence" id="bride-residence">ગામ - દેવકીગાલોલ નિવાસી</p>
+                <p class="bio-parents" id="bride-parents">અ.સૌ.વનિતાબેન તથા શ્રી મુકેશભાઈ છગનભાઇ ક્યાડા ની
+                  લાડકવાયી
+                  સુપુત્રી</p>
+                <h3 class="bio-name" id="bride-full">ચિ. વૈશાલી</h3>
+              </div>
+            </div>
+            <p class="invite-prose samvat-line" id="samvat-line">સવંત ૨૦૮૩ ના પોષ વદ ૧૧ ને મંગળવાર તારીખ ૦૨-૦૨-૨૦૨૭ ના
+              શુભ દિવસે તોરણ નિર્ધાયા છે. તો આ પાવન પરિણય ની મધુર ઘડીએ આપ સર્વે ને પધારવા અંતર નો આવકાર આપીએ છીએ.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         MANGLIK AVSARO (6 ROYAL EVENT CARDS)
+         ========================================================= -->
+    <section id="events" class="section section-alt">
+      <div class="section-bg-art" aria-hidden="true">
+        <img src="assets/bg-sangeet.jpg" alt="" />
+        <div class="section-bg-vignette"></div>
+      </div>
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">॥ શ્રી બ્રહ્માણી માં ॥</span>
+          <h2 class="section-title">માંગલિક અવસરો</h2>
+          <div class="gold-divider"><span></span><i>✦</i><span></span></div>
+        </div>
+
+        <div class="events-grid" id="events-container">
+          <article class="glass-card event-card reveal" style="transition-delay: 0ms;">
+            <div class="event-icon" aria-hidden="true">🎶</div>
+            <h3 class="event-title">॥ ગીત ગુંજન ॥</h3>
+            <p class="event-meta">📅 તા. ૩૧-૦૧-૨૦૨૭, રવિવાર</p>
+            <p class="event-meta">⏰ સાંજે 8:૦૦ કલાકે.</p>
+            <div class="event-hosts">
+              <div>અ.સૌ. હેમાલી ભૌતિક ચોવટિયા</div>
+            </div>
+          </article>
+
+          <article class="glass-card event-card reveal" style="transition-delay: 75ms;">
+            <div class="event-icon" aria-hidden="true">🕉️</div>
+            <h3 class="event-title">॥ મંડપ મુહૂર્ત ॥</h3>
+            <p class="event-meta">📅 તા. ૦૧-૦૨-૨૦૨૭, રવિવાર</p>
+            <p class="event-meta">⏰ સવારે ૬:૦૦ કલાકે.</p>
+            <div class="event-hosts">
+              <div>અ.સૌ. ગીતાબેન જેરામભાઈ પીપળીયા</div>
+            </div>
+          </article>
+
+          <article class="glass-card event-card reveal" style="transition-delay: 150ms;">
+            <div class="event-icon" aria-hidden="true">🍽️</div>
+            <h3 class="event-title">॥ ભોજન સમારંભ ॥</h3>
+            <p class="event-meta">📅 તા. ૦૧-૦૨-૨૦૨૭, સોમવાર</p>
+            <p class="event-meta">⏰ બપોરે ૧૧:૩૦ કલાકે.</p>
+            <div class="event-hosts">
+              <div>અ.સૌ. બંસીબેન જયકુમાર પીપળીયા</div>
+            </div>
+          </article>
+
+          <article class="glass-card event-card reveal" style="transition-delay: 225ms;">
+            <div class="event-icon" aria-hidden="true">
+              <img src="assets/dandiya.png" alt="રાસ ગરબા" class="event-icon-img" />
+            </div>
+            <h3 class="event-title">॥ રાસ ગરબા ॥</h3>
+            <p class="event-meta">📅 તા. ૦૧-૦૨-૨૦૨૭, સોમવાર</p>
+            <p class="event-meta">⏰ રાત્રે ૦૯:૦૦ કલાકે.</p>
+            <div class="event-hosts">
+              <div>અ.સૌ. મીરાબેન પ્રતીકભાઇ ગોંડલિયા</div>
+              <div>અ.સૌ. સ્નેહલબેન રોહિતભાઈ સાવલિયા</div>
+            </div>
+          </article>
+
+          <article class="glass-card event-card reveal" style="transition-delay: 300ms;">
+            <div class="event-icon" aria-hidden="true">🐎</div>
+            <h3 class="event-title">॥ જાન પ્રસ્થાન ॥</h3>
+            <p class="event-meta">📅 તા. ૦૨-૦૨-૨૦૨૭, મંગળવાર</p>
+            <p class="event-meta">⏰ વહેલી સવારે ૦૫:૩૦ કલાકે દેવકીગાલોલ મુકામે જશે.</p>
+            <div class="event-hosts">
+              <div>અ.સૌ. સંગીતાબેન વિપુલભાઈ સાબલપરા</div>
+            </div>
+          </article>
+
+          <article class="glass-card event-card reveal featured" style="transition-delay: 375ms;">
+            <div class="event-icon" aria-hidden="true">💍</div>
+            <h3 class="event-title">॥ હસ્ત મેળાપ ॥</h3>
+            <p class="event-meta">📅 તા. ૦૨-૦૨-૨૦૨૭, મંગળવાર</p>
+            <p class="event-meta">⏰ બપોરે ૧૧:૩૦ કલાકે.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PARIVAR DARSHAN & TAHUKO
+         ========================================================= -->
+    <section id="family" class="section">
+      <div class="section-bg-art" aria-hidden="true">
+        <img src="assets/bg-family.jpg" alt="" />
+        <div class="section-bg-vignette"></div>
+      </div>
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">સ્નેહી પરિવાર</span>
+          <h2 class="section-title">પરિવાર દર્શન &amp; ટહુકો</h2>
+          <div class="gold-divider"><span></span><i>✦</i><span></span></div>
+        </div>
+
+        <div class="family-grid">
+          <article class="glass-card family-card reveal">
+            <div class="family-icon">👑</div>
+            <h3>॥ નિમંત્રક ॥</h3>
+            <div id="inviters-card-list" class="family-lines">
+              <p>શ્રી સન્મુખભાઈ પરસોતમભાઈ પીપળીયા</p>
+            </div>
+            <p class="family-subline" id="inviter-address">મું. નાજાપુર તા. કુંકાવાવ, જી. અમરેલી</p>
+            <p class="family-subline" id="inviter-phones">મો. ૮૨૦૦૪ ૦૪૫૫૨, ૯૩૭૭૩ ૦૧૪૫૦</p>
+          </article>
+
+          <article class="glass-card family-card reveal">
+            <div class="family-icon">🌺</div>
+            <h3>॥ મોસાળ પક્ષ ॥</h3>
+            <div id="mosal-list" class="family-lines">
+              <p>શ્રી ચતુરભાઈ મોહનભાઈ ગોધાણી</p>
+              <p>શ્રી ધીરુભાઈ મોહનભાઈ ગોધાણી</p>
+              <p>(ગામ :- ભલગામ)</p>
+            </div>
+          </article>
+
+          <!-- <article class="glass-card family-card reveal">
+            <div class="family-icon">🙏</div>
+            <h3>॥ અંતરના આશીર્વાદ ॥</h3>
+            <div id="blessings-list" class="family-lines">
+              <p>સ્વ. ગગજીભાઈ દેવજીભાઈ પીપળીયા</p>
+              <p>સ્વ. સંતોકબેન ગગજીભાઈ પીપળીયા</p>
+              <p>સ્વ. મનુભાઈ ગગજીભાઈ પીપળીયા</p>
+              <p>સ્વ. મેનાબેન ધીરૂભાઈ પીપળીયા</p>
+            </div>
+            <p class="family-signoff" id="family-signoff">પીપળીયા પરિવારના જયશ્રી કૃષ્ણ</p>
+          </article> -->
+        </div>
+
+        <div class="family-two-panel">
+          <article class="glass-card family-card reveal">
+            <h3>॥ સ્નેહાધિન ॥</h3>
+            <div class="two-col-names" id="elders-grid">
+              <div>
+                <p>સ્વ. વશરામભાઇ વાધાભાઈ પીપળીયા</p>
+                <p>શ્રી પરસોતમભાઈ વશરામભાઇ પીપળીયા</p>
+                <p>શ્રી સન્મુખભાઈ પરસોતમભાઈ પીપળીયા</p>
+                <p>શ્રી જેરામભાઈ પરસોતમભાઈ પીપળીયા</p>
+                <p>શ્રી રવજીભાઈ લક્ષ્મણભાઈ પીપળીયા</p>
+                <p>શ્રી ધનજીભાઈ લક્ષ્મણભાઈ પીપળીયા</p>
+                <p>શ્રી ભગવાનભાઈ રાધવભાઈ પીપળીયા</p>
+                <p>શ્રી ગોવિંદભાઈ વાલજીભાઈ પીપળીયા</p>
+                <p>શ્રી ભોળાભાઈ વાલજીભાઈ પીપળીયા</p>
+              </div>
+              <div>
+                <p>શ્રી રસિકભાઈ વાલજીભાઈ પીપળીયા</p>
+                <p>શ્રી પરસોતમભાઈ બચુભાઈ પીપળીયા</p>
+                <p>શ્રી મૂળજીભાઈ બચુભાઈ પીપળીયા</p>
+                <p>શ્રી લાલજીભાઈ બચુભાઈ પીપળીયા</p>
+                <p>શ્રી મનુભાઈ બચુભાઈ પીપળીયા</p>
+                <p>શ્રી રમેશભાઈ કેશુભાઈ સરધારા</p>
+                <p>શ્રી બાલુભાઈ કરશનભાઇ રૂડાણી</p>
+                <p>શ્રી અશોકભાઈ વલ્લભભાઈ રૂડાણી </p>
+                <p>અમારા માતુશ્રી અ.સૌ. સવિતાબેન પરસોતમભાઈ પીપળીયા</p>
+              </div>
+            </div>
+          </article>
+          <article class="glass-card family-card reveal">
+            <h3>॥ દર્શનાભિલાષી ॥</h3>
+            <div class="two-col-names" id="darshan-grid">
+              <div>
+                <p>શ્રી જયકુમાર જેરામભાઈ પીપળીયા</p>
+                <p>શ્રી અલ્પેશકુમાર રવજીભાઈ પીપળીયા</p>
+                <p>શ્રી નિલેશકુમાર રવજીભાઈ પીપળીયા</p>
+                <p>શ્રી અમિતકુમાર ધનજીભાઈ પીપળીયા</p>
+                <p>શ્રી કિશનકુમાર ધનજીભાઈ પીપળીયા</p>
+              </div>
+              <div>
+                <p>શ્રી ચંદુભાઈ ગોવિંદભાઈ પીપળીયા</p>
+                <p>શ્રી ઘનશ્યામભાઈ ગોવિંદભાઈ પીપળીયા</p>
+                <p>શ્રી મેહુલકુમાર ભોળાભાઈ પીપળીયા</p>
+                <p>શ્રી મયુરકુમાર પરસોતમભાઈ પીપળીયા</p>
+                <p>શ્રી કપિલકુમાર મૂળજીભાઈ પીપળીયા</p>
+                <p>શ્રી મીતકુમાર મુનાભાઈ પીપળીયા</p>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="tahuko-banner glass-card reveal">
+          <span class="tahuko-badge">🕊️ ॥ ટહુકો ॥</span>
+          <p class="tahuko-text" id="tahuko-verse">કોયલના ટહુકારે, મનના મલકારે, ઉગતી ઉષાએ, આથમતી સંધ્યાએ, ડગલામાં દશ
+            વાર,
+            પગલામાં પંદર વાર, નયનમાં નેવુ વાર, સપનામાં સો વાર, હૈયામાં હજાર વાર,
+            લખતી વખતે લાખો વાર, આપને કહેવાનું કે અમારા ભાઈ તથા મામા ના લગ્નમાં
+            જરૂર ને જરૂર આવજો હો.... ને....</p>
+          <p class="tahuko-kids" id="tahuko-kids">સાક્ષી પ્ર....</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SHUBH STHAL (VENUES & INTERACTIVE GOOGLE MAP)
+         ========================================================= -->
+    <section id="venue" class="section section-alt">
+      <div class="section-bg-art" aria-hidden="true">
+        <img src="assets/bg-baraat.jpg" alt="" />
+        <div class="section-bg-vignette"></div>
+      </div>
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">માર્ગદર્શન</span>
+          <h2 class="section-title">શુભ સ્થળ અને નકશો</h2>
+          <div class="gold-divider"><span></span><i>✦</i><span></span></div>
+        </div>
+
+        <div class="venue-grid">
+          <div class="venue-stack">
+            <div class="glass-card venue-info-card reveal">
+              <h3 id="home-venue-title">॥ શુભ સ્થળ ॥</h3>
+              <p class="venue-host" id="home-venue-host">શ્રી સન્મુખભાઈ પરસોતમભાઈ પીપળીયા</p>
+              <p class="venue-address" id="home-venue-addr">મું. નાજાપુર
+                તા. કુંકાવાવ, જી. અમરેલી</p>
+              <a id="home-map-link" href="https://maps.app.goo.gl/MVsBfbFtGh6TZmyB9" target="_blank"
+                rel="noopener noreferrer" class="btn-outline-gold btn-sm">
+                📍 ગૂગલ મેપ પર જુઓ
+              </a>
+            </div>
+
+            <div class="glass-card venue-info-card reveal">
+              <h3 id="wedding-venue-title">॥ શુભ લગ્ન સ્થળ ॥</h3>
+              <p class="venue-host" id="wedding-venue-host">શ્રી મુકેશભાઈ છગનભાઇ ક્યાડા</p>
+              <p class="venue-address" id="wedding-venue-addr">મું. દેવકીગાલોલ,
+                તા. જેતપુર, જી. જૂનાગઢ</p>
+              <p>શ્રી બુટેશ્વર મહાદેવ મંદિર</p>
+              <a id="wedding-map-link" href="https://maps.app.goo.gl/CTDENGzdkppnqbEr5" target="_blank"
+                rel="noopener noreferrer" class="btn-gold-shimmer btn-sm">
+                📍 લગ્ન સ્થળ મેપ જુઓ
+              </a>
+            </div>
+          </div>
+
+          <div class="glass-card map-frame-card reveal">
+            <iframe id="venue-iframe" title="લગ્ન સ્થળનો નકશો" loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade" src="https://maps.app.goo.gl/CTDENGzdkppnqbEr5">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         E-INVITATION & WHATSAPP OK RETURN MESSAGE
+         ========================================================= -->
+    <section id="rsvp" class="section" data-whatsapp="918200404552">
+      <div class="section-bg-art bg-art-ganesha" aria-hidden="true">
+        <img src="assets/bg-ganesha.jpg" alt="" />
+        <div class="section-bg-vignette"></div>
+      </div>
+      <div class="container">
+        <div class="glass-card rsvp-card reveal">
+          <div class="section-header">
+            <span class="section-tag">:: ઈ-આમંત્રણ ::</span>
+            <h2 class="section-title">પીપળીયા પરિવાર આપની પ્રતીક્ષામાં</h2>
+            <p class="section-subtitle">
+              સ્નેહી સ્વજનશ્રી, આ ડિજિટલ કાર્ડને રૂબરૂ મળ્યા તુલ્ય સમજી અમારા આંગણે આવેલા શુભ પ્રસંગમાં જરૂરથી પધારશોજી.
+              આ કાર્ડ વાંચી <strong>OK</strong> નો રીટર્ન મેસેજ કરવા નમ્ર વિનંતી.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p class="footer-names" id="footer-names">ચિ. હર્ષદ ♥ ચિ. વૈશાલી</p>
+      <p class="footer-hashtag" id="footer-hashtag">#હર્ષદવૈશાલી • પીપળીયા પરિવાર</p>
+    </div>
+  </footer>
+
+  <audio id="bg-music" src="assets/Mangal%20Rang%20From%20Ramayana.mp3" autoplay loop preload="auto"></audio>
+  <script src="script.js"></script>
+</body>
+
+</html>
