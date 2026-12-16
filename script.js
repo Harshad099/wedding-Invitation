@@ -54,6 +54,9 @@
   }
 
   unlockEvents.forEach((evt) => document.addEventListener(evt, unlockAudio, { passive: true }));
+  if (bgMusic) {
+    bgMusic.addEventListener("canplay", startMusic, { once: true });
+  }
   startMusic();
 
   // 3. Intro Curtain Auto-Reveal (15 seconds)

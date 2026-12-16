@@ -22,6 +22,7 @@
 </head>
 
 <body>
+  <audio id="bg-music" src="assets/Mangal%20Rang%20From%20Ramayana.mp3" autoplay loop preload="auto"></audio>
   <!-- Gold & Petal Particle Canvas -->
   <canvas id="gold-particles" aria-hidden="true"></canvas>
 
@@ -288,7 +289,9 @@
 
         <div class="events-grid" id="events-container">
           <article class="glass-card event-card reveal" style="transition-delay: 0ms;">
-            <div class="event-icon" aria-hidden="true">🎶</div>
+            <div class="event-icon" aria-hidden="true">
+              <img src="assets/tabla-shehnai.png" alt="ગીત ગુંજન" class="event-icon-img" />
+            </div>
             <h3 class="event-title">॥ ગીત ગુંજન ॥</h3>
             <p class="event-meta">📅 તા. ૩૧-૦૧-૨૦૨૭, રવિવાર</p>
             <p class="event-meta">⏰ સાંજે 8:૦૦ કલાકે.</p>
@@ -298,7 +301,9 @@
           </article>
 
           <article class="glass-card event-card reveal" style="transition-delay: 75ms;">
-            <div class="event-icon" aria-hidden="true">🕉️</div>
+            <div class="event-icon" aria-hidden="true">
+              <img src="assets/mandap.png" alt="મંડપ મુહૂર્ત" class="event-icon-img" />
+            </div>
             <h3 class="event-title">॥ મંડપ મુહૂર્ત ॥</h3>
             <p class="event-meta">📅 તા. ૦૧-૦૨-૨૦૨૭, રવિવાર</p>
             <p class="event-meta">⏰ સવારે ૬:૦૦ કલાકે.</p>
@@ -308,7 +313,9 @@
           </article>
 
           <article class="glass-card event-card reveal" style="transition-delay: 150ms;">
-            <div class="event-icon" aria-hidden="true">🍽️</div>
+            <div class="event-icon" aria-hidden="true">
+              <img src="assets/shahi-thali.png" alt="ભોજન સમારંભ" class="event-icon-img" />
+            </div>
             <h3 class="event-title">॥ ભોજન સમારંભ ॥</h3>
             <p class="event-meta">📅 તા. ૦૧-૦૨-૨૦૨૭, સોમવાર</p>
             <p class="event-meta">⏰ બપોરે ૧૧:૩૦ કલાકે.</p>
@@ -331,7 +338,9 @@
           </article>
 
           <article class="glass-card event-card reveal" style="transition-delay: 300ms;">
-            <div class="event-icon" aria-hidden="true">🐎</div>
+            <div class="event-icon" aria-hidden="true">
+              <img src="assets/rath.png" alt="જાન પ્રસ્થાન" class="event-icon-img" />
+            </div>
             <h3 class="event-title">॥ જાન પ્રસ્થાન ॥</h3>
             <p class="event-meta">📅 તા. ૦૨-૦૨-૨૦૨૭, મંગળવાર</p>
             <p class="event-meta">⏰ વહેલી સવારે ૦૫:૩૦ કલાકે દેવકીગાલોલ મુકામે જશે.</p>
@@ -341,7 +350,9 @@
           </article>
 
           <article class="glass-card event-card reveal featured" style="transition-delay: 375ms;">
-            <div class="event-icon" aria-hidden="true">💍</div>
+            <div class="event-icon" aria-hidden="true">
+              <img src="assets/hastmelap.png" alt="હસ્ત મેળાપ" class="event-icon-img" />
+            </div>
             <h3 class="event-title">॥ હસ્ત મેળાપ ॥</h3>
             <p class="event-meta">📅 તા. ૦૨-૦૨-૨૦૨૭, મંગળવાર</p>
             <p class="event-meta">⏰ બપોરે ૧૧:૩૦ કલાકે.</p>
@@ -367,7 +378,28 @@
 
         <div class="family-grid">
           <article class="glass-card family-card reveal">
-            <div class="family-icon">👑</div>
+            <div class="family-icon" aria-hidden="true">
+              <svg class="event-icon-img" viewBox="0 0 64 64" fill="none" stroke-linecap="round"
+                stroke-linejoin="round">
+                <defs>
+                  <linearGradient id="kalashGold" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#E5C87E" />
+                    <stop offset="50%" stop-color="#C89432" />
+                    <stop offset="100%" stop-color="#7A4F0A" />
+                  </linearGradient>
+                </defs>
+                <path d="M32 22 C24 14, 15 16, 17 24 C21 23, 27 23, 32 22 Z" fill="#2E7D32" stroke="#1B5E20"
+                  stroke-width="1.3" />
+                <path d="M32 22 C40 14, 49 16, 47 24 C43 23, 37 23, 32 22 Z" fill="#2E7D32" stroke="#1B5E20"
+                  stroke-width="1.3" />
+                <path d="M32 7 C38 11, 39 19, 32 23 C25 19, 26 11, 32 7 Z" fill="#8D5524" stroke="#5C3310"
+                  stroke-width="1.5" />
+                <path d="M23 23 L41 23 L38 28 C46 33, 47 46, 39 53 L25 53 C17 46, 18 33, 26 28 Z"
+                  fill="url(#kalashGold)" stroke="#6E4406" stroke-width="1.8" />
+                <path d="M32 34 L32 44 M27 39 L37 39" stroke="#B71C1C" stroke-width="2" />
+                <path d="M15 55 L49 55" stroke="#8C5A0D" stroke-width="2.6" />
+              </svg>
+            </div>
             <h3>॥ નિમંત્રક ॥</h3>
             <div id="inviters-card-list" class="family-lines">
               <p>શ્રી સન્મુખભાઈ પરસોતમભાઈ પીપળીયા</p>
@@ -377,7 +409,9 @@
           </article>
 
           <article class="glass-card family-card reveal">
-            <div class="family-icon">🌺</div>
+            <div class="family-icon" aria-hidden="true">
+              <img src="assets/icon-mosal.png" alt="મોસાળ પક્ષ" class="event-icon-img" />
+            </div>
             <h3>॥ મોસાળ પક્ષ ॥</h3>
             <div id="mosal-list" class="family-lines">
               <p>શ્રી ચતુરભાઈ મોહનભાઈ ગોધાણી</p>
@@ -401,6 +435,9 @@
 
         <div class="family-two-panel">
           <article class="glass-card family-card reveal">
+            <div class="family-icon" aria-hidden="true">
+              <img src="assets/icon-snehadhin.png" alt="સ્નેહાધિન" class="event-icon-img" />
+            </div>
             <h3>॥ સ્નેહાધિન ॥</h3>
             <div class="two-col-names" id="elders-grid">
               <div>
@@ -417,7 +454,7 @@
               <div>
                 <p>શ્રી રસિકભાઈ વાલજીભાઈ પીપળીયા</p>
                 <p>શ્રી પરસોતમભાઈ બચુભાઈ પીપળીયા</p>
-                <p>શ્રી મૂળજીભાઈ બચુભાઈ પીપળીયા</p>
+                <p>સ્વ. મૂળજીભાઈ બચુભાઈ પીપળીયા</p>
                 <p>શ્રી લાલજીભાઈ બચુભાઈ પીપળીયા</p>
                 <p>શ્રી મનુભાઈ બચુભાઈ પીપળીયા</p>
                 <p>શ્રી રમેશભાઈ કેશુભાઈ સરધારા</p>
@@ -428,13 +465,16 @@
             </div>
           </article>
           <article class="glass-card family-card reveal">
+            <div class="family-icon" aria-hidden="true">
+              <img src="assets/icon-darshan.png" alt="દર્શનાભિલાષી" class="event-icon-img" />
+            </div>
             <h3>॥ દર્શનાભિલાષી ॥</h3>
             <div class="two-col-names" id="darshan-grid">
               <div>
                 <p>શ્રી જયકુમાર જેરામભાઈ પીપળીયા</p>
                 <p>શ્રી અલ્પેશકુમાર રવજીભાઈ પીપળીયા</p>
                 <p>શ્રી નિલેશકુમાર રવજીભાઈ પીપળીયા</p>
-                <p>શ્રી અમિતકુમાર ધનજીભાઈ પીપળીયા</p>
+                <p>શ્રી સ્મિતભાઈ ધનજીભાઈ પીપળીયા</p>
                 <p>શ્રી કિશનકુમાર ધનજીભાઈ પીપળીયા</p>
               </div>
               <div>
@@ -451,12 +491,12 @@
 
         <div class="tahuko-banner glass-card reveal">
           <span class="tahuko-badge">🕊️ ॥ ટહુકો ॥</span>
-          <p class="tahuko-text" id="tahuko-verse">કોયલના ટહુકારે, મનના મલકારે, ઉગતી ઉષાએ, આથમતી સંધ્યાએ, ડગલામાં દશ
-            વાર,
+          <p class="tahuko-text" id="tahuko-verse">કોયલના ટહુકારે, મનના મલકારે, ઉગતી ઉષાએ, આથમતી સંધ્યાએ,
+            ડગલામાં દશ વાર,
             પગલામાં પંદર વાર, નયનમાં નેવુ વાર, સપનામાં સો વાર, હૈયામાં હજાર વાર,
             લખતી વખતે લાખો વાર, આપને કહેવાનું કે અમારા ભાઈ તથા મામા ના લગ્નમાં
-            જરૂર ને જરૂર આવજો હો.... ને....</p>
-          <p class="tahuko-kids" id="tahuko-kids">સાક્ષી પ્ર....</p>
+            જલૂલ ને જલૂલ આવજો હો.... ને....</p>
+          <p class="tahuko-kids" id="tahuko-kids">સાક્ષી, પ્રણીથ....</p>
         </div>
       </div>
     </section>
@@ -494,7 +534,7 @@
               <p class="venue-host" id="wedding-venue-host">શ્રી મુકેશભાઈ છગનભાઇ ક્યાડા</p>
               <p class="venue-address" id="wedding-venue-addr">મું. દેવકીગાલોલ,
                 તા. જેતપુર, જી. જૂનાગઢ</p>
-              <p>શ્રી બુટેશ્વર મહાદેવ મંદિર</p>
+              <p>શ્રી બુઢેશ્વર મહાદેવ મંદિર</p>
               <a id="wedding-map-link" href="https://maps.app.goo.gl/CTDENGzdkppnqbEr5" target="_blank"
                 rel="noopener noreferrer" class="btn-gold-shimmer btn-sm">
                 📍 લગ્ન સ્થળ મેપ જુઓ
@@ -541,7 +581,6 @@
     </div>
   </footer>
 
-  <audio id="bg-music" src="assets/Mangal%20Rang%20From%20Ramayana.mp3" autoplay loop preload="auto"></audio>
   <script src="script.js"></script>
 </body>
 
