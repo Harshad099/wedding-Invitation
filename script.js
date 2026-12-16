@@ -21,7 +21,7 @@
 
   // 2. Background Wedding Song Player (Always On)
   const bgMusic = document.getElementById("bg-music");
-  const unlockEvents = ["click", "touchstart", "pointerdown", "touchend", "keydown"];
+  const unlockEvents = ["click", "touchstart", "touchend", "mousedown", "pointerdown", "keydown"];
 
   function removeAudioUnlockListeners() {
     unlockEvents.forEach((evt) => document.removeEventListener(evt, unlockAudio));
@@ -34,7 +34,7 @@
       return;
     }
     bgMusic.muted = false;
-    bgMusic.volume = 0.65;
+    bgMusic.volume = 0.9;
     const playPromise = bgMusic.play();
     if (playPromise && typeof playPromise.then === "function") {
       playPromise
@@ -59,39 +59,25 @@
   }
   startMusic();
 
-  // 3. Intro Curtain Auto-Reveal (15 seconds)
+  // 3. Intro Door Reveal on Click (starts song immediately)
   const introOverlay = document.getElementById("intro-overlay");
-  const introTimerEl = document.getElementById("intro-timer");
-  if (introOverlay) {
+  const openInviteBtn = document.getElementById("open-invite-btn");
+  if (introOverlay && openInviteBtn) {
     document.body.classList.add("no-scroll");
-    let remainingSecs = 5;
     let introOpened = false;
 
     const openIntro = () => {
       if (introOpened) return;
       introOpened = true;
+      startMusic();
       introOverlay.classList.add("opened");
       document.body.classList.remove("no-scroll");
-      startMusic();
       setTimeout(() => {
         introOverlay.style.display = "none";
       }, 2900);
     };
 
-    if (introTimerEl) {
-      introTimerEl.textContent = toGujaratiNum(remainingSecs);
-    }
-
-    const introCountdown = setInterval(() => {
-      remainingSecs--;
-      if (introTimerEl && remainingSecs >= 0) {
-        introTimerEl.textContent = toGujaratiNum(remainingSecs);
-      }
-      if (remainingSecs <= 0) {
-        clearInterval(introCountdown);
-        openIntro();
-      }
-    }, 1000);
+    openInviteBtn.addEventListener("click", openIntro);
   }
 
   // 4. Mobile Navigation
